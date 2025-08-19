@@ -1,11 +1,11 @@
 {
-  "gitSyncId": "68a3276fd0b8bb03282a0ce8_b6c7b9ff-7995-4cbf-803e-ad164df0717f",
-  "id": "Page1_DeleteUser",
+  "gitSyncId": "68a480a1d0b8bb03282a35b1_2643280e-4298-49bf-a135-8b8718ff3d84",
+  "id": "User from Same Country_GetGenders",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "DELETE FROM public.\"users\"\n  WHERE id = '{{Table1.selectedRow.id}}'",
+      "body": "SELECT DISTINCT(gender) FROM public.\"users\" WHERE gender <> '';",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -22,13 +22,9 @@
       "name": "Users Database",
       "pluginId": "postgres-plugin"
     },
-    "dynamicBindingPathList": [
-      {
-        "key": "body"
-      }
-    ],
-    "name": "DeleteUser",
-    "pageId": "Page1",
+    "dynamicBindingPathList": [],
+    "name": "GetGenders",
+    "pageId": "User from Same Country",
     "runBehaviour": "MANUAL",
     "userSetOnLoad": false
   }

@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "68a480a1d0b8bb03282a35b1_8c73f22f-c0d2-4a17-b959-f60dbcbefce1",
+  "id": "User from Same Country_Utils",
+  "unpublishedCollection": {
+    "name": "Utils",
+    "pageId": "User from Same Country",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "property",
+        "value": "\"User Name\""
+      }
+    ]
+  }
+}

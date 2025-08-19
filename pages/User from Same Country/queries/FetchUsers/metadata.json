@@ -1,11 +1,11 @@
 {
-  "gitSyncId": "68a3276fd0b8bb03282a0ce8_dfe68392-485a-41d3-bace-edbc87b7c822",
-  "id": "Page1_FetchUsers",
+  "gitSyncId": "68a480a1d0b8bb03282a35b1_88b20888-ccd2-4d5f-8721-3d7777d7feaa",
+  "id": "User from Same Country_FetchUsers",
   "pluginId": "postgres-plugin",
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT id, gender, name, email FROM public.\"users\"\nWHERE gender ILIKE '{{GenderFilter.selectedOptionValue}}';",
+      "body": "SELECT id, gender, name, email FROM public.\"users\"\nLIMIT 10;",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [
@@ -22,13 +22,9 @@
       "name": "Users Database",
       "pluginId": "postgres-plugin"
     },
-    "dynamicBindingPathList": [
-      {
-        "key": "body"
-      }
-    ],
+    "dynamicBindingPathList": [],
     "name": "FetchUsers",
-    "pageId": "Page1",
+    "pageId": "User from Same Country",
     "runBehaviour": "ON_PAGE_LOAD",
     "userSetOnLoad": false
   }
